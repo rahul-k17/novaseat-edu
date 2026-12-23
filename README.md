@@ -1,0 +1,1 @@
+# novaseat-edu
